@@ -7,8 +7,8 @@
   <meta name="description" content="Portfolio and Resume of Seif Amr — Full-Stack Web Developer &amp; Computer and Data Science student at Alexandria University. Skilled in React, Node.js, Express, MongoDB, RESTful APIs, and AI automation pipelines with n8n.">
 
   <!-- Favicon / OpenGraph Meta -->
-  <link rel="icon" href="Seif.webp" type="image/webp">
-  <link rel="apple-touch-icon" href="Seif.webp">
+  <link rel="icon" href="apple-touch-icon.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="512x512" href="apple-touch-icon.png">
   <meta property="og:title" content="Seif Amr | Full-Stack Web Developer">
   <meta property="og:description" content="Computer and Data Science student at Alexandria University specializing in Full-Stack Web Development, RESTful APIs, and AI automation.">
   <meta property="og:image" content="Seif.webp">
@@ -862,6 +862,17 @@
       gap: 12px;
     }
 
+    .cv-main-col {
+      flex: 0 0 60%;
+      max-width: 60%;
+      min-width: 0;
+    }
+    .cv-side-col {
+      flex: 0 0 40%;
+      max-width: 40%;
+      min-width: 0;
+    }
+
     .cv-section-card {
       background: var(--bg-black-100);
       border: 1px solid var(--bg-black-50);
@@ -957,8 +968,8 @@
        SECTION 4: SERVICES
        ========================================================================== */
     .service-item {
-      flex: 0 0 33.333%;
-      max-width: 33.333%;
+      flex: 0 0 50%;
+      max-width: 50%;
       margin-bottom: 30px;
     }
     .service-item-inner {
@@ -1673,6 +1684,10 @@
         flex: 0 0 100%;
         max-width: 100%;
       }
+      .cv-main-col, .cv-side-col {
+        flex: 0 0 100%;
+        max-width: 100%;
+      }
       .service-item {
         flex: 0 0 50%;
         max-width: 50%;
@@ -1686,6 +1701,13 @@
     @media (max-width: 767px) {
       .section {
         padding: 70px 15px 110px;
+      }
+      .container {
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+      .cv-section-card {
+        padding: 20px 18px;
       }
       .section-title h2 {
         font-size: 30px;
@@ -2054,7 +2076,7 @@
             </div>
 
             <!-- Experience Card (Exact Bullets from CV) -->
-            <div class="padd-15" style="flex: 0 0 60%; max-width: 60%;">
+            <div class="cv-main-col padd-15">
               <div class="cv-section-card">
                 <h4 class="cv-card-title"><i class="fa fa-briefcase"></i> Experience</h4>
                 <ul class="cv-bullet-list">
@@ -2076,7 +2098,7 @@
             </div>
 
             <!-- Technical Skills & Education Sidebar -->
-            <div class="padd-15" style="flex: 0 0 40%; max-width: 40%;">
+            <div class="cv-side-col padd-15">
               
               <!-- Education Card -->
               <div class="cv-section-card">
@@ -2258,7 +2280,7 @@
           <div class="row">
             
             <!-- Category 1: Frontend -->
-            <div class="service-item padd-15" style="flex: 0 0 50%; max-width: 50%;">
+            <div class="service-item padd-15">
               <div class="tech-category-card">
                 <div class="tech-category-header">
                   <div class="tech-category-title">
@@ -2281,7 +2303,7 @@
             </div>
 
             <!-- Category 2: Backend -->
-            <div class="service-item padd-15" style="flex: 0 0 50%; max-width: 50%;">
+            <div class="service-item padd-15">
               <div class="tech-category-card">
                 <div class="tech-category-header">
                   <div class="tech-category-title">
@@ -2303,7 +2325,7 @@
             </div>
 
             <!-- Category 3: Databases -->
-            <div class="service-item padd-15" style="flex: 0 0 50%; max-width: 50%;">
+            <div class="service-item padd-15">
               <div class="tech-category-card">
                 <div class="tech-category-header">
                   <div class="tech-category-title">
@@ -2324,7 +2346,7 @@
             </div>
 
             <!-- Category 4: Programming & Tools -->
-            <div class="service-item padd-15" style="flex: 0 0 50%; max-width: 50%;">
+            <div class="service-item padd-15">
               <div class="tech-category-card">
                 <div class="tech-category-header">
                   <div class="tech-category-title">
