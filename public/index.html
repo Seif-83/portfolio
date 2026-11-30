@@ -1310,6 +1310,84 @@
       color: var(--skin-color);
     }
 
+
+    /* ==========================================================================
+       SECTION 6b: FEATURED PROJECTS (real client work, screenshots from inside)
+       ========================================================================== */
+    .fp-intro {
+      text-align: center;
+      max-width: 760px;
+      margin: -30px auto 42px;
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: var(--text-black-700);
+    }
+    .fp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 30px;
+      align-items: stretch;
+    }
+    .fp-grid.fp-grid-single { grid-template-columns: 1fr; }
+    .fp-card { width: 100%; }
+    .fp-card .project-card {
+      margin-bottom: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .fp-card .project-header { display: block; margin: 0 0 10px; }
+    .fp-badge { margin: 0 0 12px; align-self: flex-start; }
+    .fp-card .project-header-text h2 { font-size: 20px; line-height: 1.35; }
+    .fp-card .project-desc { margin-bottom: 6px; }
+    .fp-card .project-links { margin-top: auto; padding-top: 14px; }
+    .fp-shot-wrap {
+      margin: 0 0 12px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--bg-black-50);
+      background: var(--bg-black-50);
+    }
+    .fp-shot {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top center;
+      background: #0d0d0d;
+    }
+    .fp-thumbs {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 10px;
+      margin: 0 0 22px;
+    }
+    .fp-shot-wrap .mockup-url {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: calc(100% - 64px);
+    }
+    .fp-thumb {
+      width: 78px;
+      flex: 0 0 auto;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 8px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      opacity: .5;
+      background: var(--bg-black-50);
+      transition: opacity .2s ease, border-color .2s ease, transform .2s ease;
+    }
+    .fp-thumb:hover { opacity: .85; transform: translateY(-2px); }
+    .fp-thumb.active { opacity: 1; border-color: var(--skin-color); }
+    @media (max-width: 1100px) {
+      .fp-grid { grid-template-columns: 1fr; }
+      .fp-card .project-card { height: auto; }
+    }
+
     /* ==========================================================================
        SECTION 7: CONTACT
        ========================================================================== */
@@ -2393,238 +2471,111 @@
             </div>
           </div>
 
+          <!-- ===== FEATURED PROJECTS: real client builds, screenshots from inside ===== -->
           <div class="row">
-            
-            <!-- Project 1: Seifinity (Personal Web Development Portfolio from CV) -->
-            <div class="padd-15" style="width: 100%;" data-category="web fullstack">
-              <div class="project-card">
-                <div class="project-header">
-                  <div class="project-header-text">
-                    <h2>Personal Web Development Portfolio — Seifinity</h2>
-                    <h4>Flagship Showcase &bull; Online Portfolio Platform</h4>
+            <p class="fp-intro padd-15">Live client builds &mdash; every screenshot below is taken from inside the running project, not a mockup.</p>
+          </div>
+          <div class="row">
+            <div class="fp-grid">
+
+              <div class="fp-card padd-15" data-category="ai web">
+                <div class="project-card">
+
+                  <div class="fp-shot-wrap">
+                    <div class="mockup-bar">
+                      <span class="mockup-dot red"></span><span class="mockup-dot yellow"></span><span class="mockup-dot green"></span>
+                      <span class="mockup-url">mr-amr-chatbot-1.vercel.app</span>
+                    </div>
+                    <img class="fp-shot" src="assets/projects/mr-amr-chatbot-hero.webp" alt="Mr. Amr Mohsen AI math assistant &mdash; landing page" loading="lazy">
                   </div>
-                  <span class="project-badge"><i class="fa fa-star"></i> Flagship</span>
-                </div>
-
-                <div class="tech-tags">
-                  <span class="tech-tag">React</span>
-                  <span class="tech-tag">TypeScript</span>
-                  <span class="tech-tag">Tailwind CSS</span>
-                  <span class="tech-tag">REST API Integration</span>
-                  <span class="tech-tag">UI/UX</span>
-                  <span class="tech-tag">Vercel Edge</span>
-                </div>
-
-                <ul class="project-desc">
-                  <li>Maintains and showcases a collection of personal and practical web development projects through a dedicated online portfolio associated with the Seifinity brand.</li>
-                  <li>Projects demonstrate front-end development, full-stack application development, REST API development, database integration, UI/UX, and problem-solving skills.</li>
-                  <li>Responsive layout, interactive component transitions, and high-speed cloud edge deployment on Vercel.</li>
-                </ul>
-
-                <!-- Browser Mockup -->
-                <div class="project-mockup-frame">
-                  <div class="mockup-bar">
-                    <span class="mockup-dot red"></span>
-                    <span class="mockup-dot yellow"></span>
-                    <span class="mockup-dot green"></span>
-                    <span class="mockup-url">https://seifinity-portfolio.vercel.app/</span>
+                  <div class="fp-thumbs">
+                    <img class="fp-thumb active" src="assets/projects/mr-amr-chatbot-hero.webp" data-full="assets/projects/mr-amr-chatbot-hero.webp" alt="Mr. Amr Mohsen AI math assistant &mdash; landing page">
+                    <img class="fp-thumb" src="assets/projects/mr-amr-chatbot-solution.webp" data-full="assets/projects/mr-amr-chatbot-solution.webp" alt="Mr. Amr Mohsen AI math assistant &mdash; step-by-step solution">
                   </div>
-                  <div class="mockup-canvas">
-                    <div style="max-width: 480px;">
-                      <i class="fa fa-globe" style="font-size: 36px; color: var(--skin-color); margin-bottom: 10px;"></i>
-                      <h4 style="color: var(--text-black-900); font-weight: 700;">Seifinity Digital Platform</h4>
-                      <p style="font-size: 13px; color: var(--text-black-700); margin-top: 5px;">Personal digital ecosystem showcasing interactive software engineering and live project builds.</p>
+
+                  <span class="project-badge fp-badge"><i class="fa fa-wand-magic-sparkles"></i> AI</span>
+                  <div class="project-header">
+                    <div class="project-header-text">
+                      <h2>Mr. Amr Mohsen &mdash; AI Math Assistant</h2>
+                      <h4>AI Study Assistant &bull; Prep-School Math &bull; Live Client Project</h4>
                     </div>
                   </div>
-                </div>
 
-                <div class="project-links">
-                  <a href="https://seifinity-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                    <i class="fa fa-arrow-up-right-from-square"></i> Launch Live Site
-                  </a>
-                  <a href="https://github.com/Seif-83" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
-                    <i class="fab fa-github"></i> GitHub Profile
-                  </a>
+                  <div class="tech-tags">
+                    <span class="tech-tag">React 19</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Vite</span>
+                    <span class="tech-tag">Tailwind CSS</span>
+                    <span class="tech-tag">Gemini + Groq</span>
+                    <span class="tech-tag">PWA</span>
+                  </div>
+
+                  <ul class="project-desc">
+                    <li>Students type, photograph or upload a math problem and get a step-by-step solution with rendered equations, in Arabic or English.</li>
+                    <li>Multi-model routing with automatic fallback (Gemini 3.5 Flash, Groq, OpenRouter) behind a serverless chat endpoint, plus an exam bank and a formula library.</li>
+                  </ul>
+
+                  <div class="project-links">
+                    <a href="https://mr-amr-chatbot-1.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                      <i class="fa fa-arrow-up-right-from-square"></i> Live Site
+                    </a>
+                    <a href="https://github.com/Seif-83/Baba-Chatbot" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
+                      <i class="fab fa-github"></i> Source Code
+                    </a>
+                  </div>
+
                 </div>
               </div>
-            </div>
 
-            <!-- Project 2: Full-Stack Web Applications (from CV) -->
-            <div class="padd-15" style="width: 100%;" data-category="fullstack web">
-              <div class="project-card">
-                <div class="project-header">
-                  <div class="project-header-text">
-                    <h2>Full-Stack Web Applications</h2>
-                    <h4>Client-Server Architecture &bull; End-to-End CRUD Persistence</h4>
+              <div class="fp-card padd-15" data-category="fullstack web">
+                <div class="project-card">
+
+                  <div class="fp-shot-wrap">
+                    <div class="mockup-bar">
+                      <span class="mockup-dot red"></span><span class="mockup-dot yellow"></span><span class="mockup-dot green"></span>
+                      <span class="mockup-url">ahmed-ref3t-platform.vercel.app</span>
+                    </div>
+                    <img class="fp-shot" src="assets/projects/ahmed-ref3t-hero.webp" alt="Ahmed Refaat Arabic language platform &mdash; landing page" loading="lazy">
                   </div>
-                  <span class="project-badge"><i class="fa fa-layer-group"></i> Full-Stack</span>
-                </div>
-
-                <div class="tech-tags">
-                  <span class="tech-tag">HTML5 / CSS3</span>
-                  <span class="tech-tag">JavaScript / TypeScript</span>
-                  <span class="tech-tag">React</span>
-                  <span class="tech-tag">Node.js</span>
-                  <span class="tech-tag">Express</span>
-                  <span class="tech-tag">MongoDB</span>
-                </div>
-
-                <ul class="project-desc">
-                  <li>Designed and developed responsive web applications using HTML, CSS, JavaScript, TypeScript, React, Node.js, and Express.</li>
-                  <li>Implemented application logic, API integration, CRUD functionality, and database connectivity.</li>
-                  <li>Engineered request sanitization, modular routing controllers, and database indexing for optimal performance.</li>
-                </ul>
-
-                <!-- Mockup -->
-                <div class="project-mockup-frame">
-                  <div class="mockup-bar">
-                    <span class="mockup-dot red"></span>
-                    <span class="mockup-dot yellow"></span>
-                    <span class="mockup-dot green"></span>
-                    <span class="mockup-url">api.fullstack.internal/v1</span>
+                  <div class="fp-thumbs">
+                    <img class="fp-thumb active" src="assets/projects/ahmed-ref3t-hero.webp" data-full="assets/projects/ahmed-ref3t-hero.webp" alt="Ahmed Refaat Arabic language platform &mdash; landing page">
+                    <img class="fp-thumb" src="assets/projects/ahmed-ref3t-grades.webp" data-full="assets/projects/ahmed-ref3t-grades.webp" alt="Ahmed Refaat Arabic language platform &mdash; grade cards">
+                    <img class="fp-thumb" src="assets/projects/ahmed-ref3t-login.webp" data-full="assets/projects/ahmed-ref3t-login.webp" alt="Ahmed Refaat Arabic language platform &mdash; login and role selection">
                   </div>
-                  <div class="mockup-canvas">
-                    <div style="max-width: 480px;">
-                      <i class="fa fa-server" style="font-size: 36px; color: var(--skin-color); margin-bottom: 10px;"></i>
-                      <h4 style="color: var(--text-black-900); font-weight: 700;">Client-Server Cloud Architecture</h4>
-                      <p style="font-size: 13px; color: var(--text-black-700); margin-top: 5px;">High-throughput RESTful routing, token authentication, and synchronized database storage.</p>
+
+                  <span class="project-badge fp-badge"><i class="fa fa-layer-group"></i> Full-Stack</span>
+                  <div class="project-header">
+                    <div class="project-header-text">
+                      <h2>Ahmed Refaat &mdash; Arabic Platform</h2>
+                      <h4>E-Learning Platform &bull; Student &amp; Teacher Dashboards &bull; Live Client Project</h4>
                     </div>
                   </div>
-                </div>
 
-                <div class="project-links">
-                  <a href="https://github.com/Seif-83" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                    <i class="fab fa-github"></i> View Repositories
-                  </a>
-                  <a href="#contact" class="project-link-btn secondary">
-                    <i class="fa fa-code-branch"></i> Inquire Project
-                  </a>
+                  <div class="tech-tags">
+                    <span class="tech-tag">React 19</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">React Router</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">Vercel Functions</span>
+                    <span class="tech-tag">Tailwind CSS</span>
+                  </div>
+
+                  <ul class="project-desc">
+                    <li>Full e-learning platform for an Arabic language teacher: three prep grades, video lessons, downloadable PDF notes and summaries, and online exams.</li>
+                    <li>Separate student and teacher dashboards with phone-based login, lesson unlocking and per-exam results, backed by Firebase and serverless API routes.</li>
+                  </ul>
+
+                  <div class="project-links">
+                    <a href="https://ahmed-ref3t-platform.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                      <i class="fa fa-arrow-up-right-from-square"></i> Live Site
+                    </a>
+                    <a href="https://github.com/Seif-83/ahmed-ref3t-platform" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
+                      <i class="fab fa-github"></i> Source Code
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
-
-            <!-- Project 3: RESTful API Development (from CV) -->
-            <div class="padd-15" style="width: 100%;" data-category="fullstack">
-              <div class="project-card">
-                <div class="project-header">
-                  <div class="project-header-text">
-                    <h2>RESTful API Development &amp; Database Integration</h2>
-                    <h4>Backend Services &bull; CRUD Architecture</h4>
-                  </div>
-                  <span class="project-badge"><i class="fa fa-network-wired"></i> Backend</span>
-                </div>
-
-                <div class="tech-tags">
-                  <span class="tech-tag">Node.js</span>
-                  <span class="tech-tag">Express</span>
-                  <span class="tech-tag">MongoDB</span>
-                  <span class="tech-tag">RESTful APIs</span>
-                  <span class="tech-tag">Postman</span>
-                </div>
-
-                <ul class="project-desc">
-                  <li>Built RESTful APIs with Node.js and Express and practiced CRUD operations with database integration.</li>
-                  <li>Implemented structured JSON responses, status code conventions, route validation, and error middlewares.</li>
-                  <li>Applied database design concepts including ERD modeling and relational schema design.</li>
-                </ul>
-
-                <div class="project-links">
-                  <a href="https://github.com/Seif-83" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                    <i class="fab fa-github"></i> Explore Code
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Project 4: Interactive Wizard Chess Game -->
-            <div class="padd-15" style="width: 100%;" data-category="web">
-              <div class="project-card">
-                <div class="project-header">
-                  <div class="project-header-text">
-                    <h2>Interactive Wizard Chess Game</h2>
-                    <h4>Visual Gameplay &bull; WebGL &amp; Modern Interactive Mechanics</h4>
-                  </div>
-                  <span class="project-badge"><i class="fa fa-chess-knight"></i> Interactive 3D</span>
-                </div>
-
-                <div class="tech-tags">
-                  <span class="tech-tag">JavaScript</span>
-                  <span class="tech-tag">WebGL / 3D</span>
-                  <span class="tech-tag">Game Logic</span>
-                  <span class="tech-tag">Vercel</span>
-                  <span class="tech-tag">Audio FX</span>
-                </div>
-
-                <ul class="project-desc">
-                  <li>Built an interactive Harry Potter-inspired wizard chess web experience with atmospheric visuals and piece mechanics.</li>
-                  <li>Engineered custom board state evaluation, responsive piece selection, move validation, and sound FX.</li>
-                  <li>Deployed live on Vercel with responsive controls across desktop and mobile screens.</li>
-                </ul>
-
-                <!-- Mockup -->
-                <div class="project-mockup-frame">
-                  <div class="mockup-bar">
-                    <span class="mockup-dot red"></span>
-                    <span class="mockup-dot yellow"></span>
-                    <span class="mockup-dot green"></span>
-                    <span class="mockup-url">https://wizard-chess-seif.vercel.app/</span>
-                  </div>
-                  <div class="mockup-canvas">
-                    <div style="max-width: 480px;">
-                      <i class="fa fa-chess-king" style="font-size: 36px; color: var(--skin-color); margin-bottom: 10px;"></i>
-                      <h4 style="color: var(--text-black-900); font-weight: 700;">Wizard Chess Digital Arena</h4>
-                      <p style="font-size: 13px; color: var(--text-black-700); margin-top: 5px;">Magical gothic atmosphere, piece animations, and strategic gameplay.</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-links">
-                  <a href="https://wizard-chess-seif.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                    <i class="fa fa-arrow-up-right-from-square"></i> Play Wizard Chess
-                  </a>
-                  <a href="https://github.com/Seif-83" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
-                    <i class="fab fa-github"></i> Repository
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Project 5: AI & Autonomous Workflow Automation using n8n -->
-            <div class="padd-15" style="width: 100%;" data-category="ai">
-              <div class="project-card">
-                <div class="project-header">
-                  <div class="project-header-text">
-                    <h2>AI &amp; Workflow Automation using n8n</h2>
-                    <h4>Autonomous Multi-Step Agent Pipelines &bull; LLM Orchestration</h4>
-                  </div>
-                  <span class="project-badge"><i class="fa fa-robot"></i> AI Automation</span>
-                </div>
-
-                <div class="tech-tags">
-                  <span class="tech-tag">n8n</span>
-                  <span class="tech-tag">LLM Agents</span>
-                  <span class="tech-tag">Webhooks</span>
-                  <span class="tech-tag">Python Scripting</span>
-                  <span class="tech-tag">REST APIs</span>
-                </div>
-
-                <ul class="project-desc">
-                  <li>Orchestrated autonomous workflow pipelines chaining Large Language Models, webhooks, and third-party APIs.</li>
-                  <li>Automated repetitive business processes, smart data routing, message extraction, and alert triggers.</li>
-                  <li>Eliminated operational bottlenecks through resilient error handling, retry policies, and logging.</li>
-                </ul>
-
-                <div class="project-links">
-                  <a href="https://github.com/Seif-83" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                    <i class="fab fa-github"></i> Explore Workflows
-                  </a>
-                  <a href="#contact" class="project-link-btn secondary">
-                    <i class="fa fa-envelope"></i> Request Custom Automation
-                  </a>
-                </div>
-              </div>
-            </div>
-
           </div>
         </div>
       </section>
@@ -3065,6 +3016,38 @@
         }
       }
     });
+  </script>
+
+  <script>
+    /* Featured projects: thumbnail click swaps the main screenshot */
+    document.querySelectorAll('.fp-card').forEach(function (card) {
+      var main = card.querySelector('.fp-shot');
+      if (!main) return;
+      card.querySelectorAll('.fp-thumb').forEach(function (thumb) {
+        thumb.addEventListener('click', function () {
+          card.querySelectorAll('.fp-thumb').forEach(function (t) { t.classList.remove('active'); });
+          thumb.classList.add('active');
+          main.src = thumb.getAttribute('data-full');
+          main.alt = thumb.getAttribute('alt');
+        });
+      });
+    });
+
+    /* Featured projects: when the filter pills hide one card, let the other span full width */
+    (function () {
+      var grid = document.querySelector('.fp-grid');
+      if (!grid) return;
+      var cards = Array.prototype.slice.call(grid.querySelectorAll('.fp-card'));
+      function sync() {
+        var visible = cards.filter(function (c) { return c.style.display !== 'none'; }).length;
+        grid.classList.toggle('fp-grid-single', visible === 1);
+      }
+      if (window.MutationObserver) {
+        var mo = new MutationObserver(sync);
+        cards.forEach(function (c) { mo.observe(c, { attributes: true, attributeFilter: ['style'] }); });
+      }
+      sync();
+    })();
   </script>
 </body>
 </html>
