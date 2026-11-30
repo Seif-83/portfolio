@@ -1329,6 +1329,16 @@
       align-items: stretch;
     }
     .fp-grid.fp-grid-single { grid-template-columns: 1fr; }
+    .fp-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    @media (min-width: 768px) {
+      .fp-card:last-child:nth-child(odd) .project-desc { max-width: 980px; }
+      .fp-card:last-child:nth-child(odd) .fp-shot,
+      .fp-grid.fp-grid-single .fp-shot {
+        aspect-ratio: 2.2 / 1;
+        object-fit: cover;
+        object-position: top center;
+      }
+    }
     .fp-card { width: 100%; }
     .fp-card .project-card {
       margin-bottom: 0;
@@ -2575,6 +2585,154 @@
                   </div>
                 </div>
               </div>
+
+              <div class="fp-card padd-15" data-category="web">
+                <div class="project-card">
+
+                  <div class="fp-shot-wrap">
+                    <div class="mockup-bar">
+                      <span class="mockup-dot red"></span><span class="mockup-dot yellow"></span><span class="mockup-dot green"></span>
+                      <span class="mockup-url">celebrjee.vercel.app</span>
+                    </div>
+                    <img class="fp-shot" src="assets/projects/celebrjee-hero.webp" alt="Celebrjee candle store &mdash; hero" loading="lazy">
+                  </div>
+                  <div class="fp-thumbs">
+                    <img class="fp-thumb active" src="assets/projects/celebrjee-hero.webp" data-full="assets/projects/celebrjee-hero.webp" alt="Celebrjee candle store &mdash; hero">
+                    <img class="fp-thumb" src="assets/projects/celebrjee-collection.webp" data-full="assets/projects/celebrjee-collection.webp" alt="Celebrjee candle store &mdash; featured collection">
+                    <img class="fp-thumb" src="assets/projects/celebrjee-categories.webp" data-full="assets/projects/celebrjee-categories.webp" alt="Celebrjee candle store &mdash; shop by mood">
+                  </div>
+
+                  <span class="project-badge fp-badge"><i class="fa fa-fire"></i> Storefront</span>
+                  <div class="project-header">
+                    <div class="project-header-text">
+                      <h2>Celebrjee &mdash; Candle Store</h2>
+                      <h4>Handcrafted Candle Brand &bull; Cart &amp; WhatsApp Checkout &bull; Live Client Project</h4>
+                    </div>
+                  </div>
+
+                  <div class="tech-tags">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">Vanilla JavaScript</span>
+                    <span class="tech-tag">Responsive</span>
+                    <span class="tech-tag">WhatsApp Checkout</span>
+                  </div>
+
+                  <ul class="project-desc">
+                    <li>Storefront for a handcrafted candle and diffuser brand: featured collection, category drawers, product detail views and a scent finder on one page.</li>
+                    <li>Basket, quantity picker and EGP totals in plain JavaScript, and checkout hands the finished order to WhatsApp with every item prefilled, so the shop runs without a backend.</li>
+                  </ul>
+
+                  <div class="project-links">
+                    <a href="https://celebrjee.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                      <i class="fa fa-arrow-up-right-from-square"></i> Live Site
+                    </a>
+                    <a href="https://github.com/Seif-83/Celebrjee" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
+                      <i class="fab fa-github"></i> Source Code
+                    </a>
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="fp-card padd-15" data-category="fullstack">
+                <div class="project-card">
+
+                  <div class="fp-shot-wrap">
+                    <div class="mockup-bar">
+                      <span class="mockup-dot red"></span><span class="mockup-dot yellow"></span><span class="mockup-dot green"></span>
+                      <span class="mockup-url">el3mmary-furniture.vercel.app</span>
+                    </div>
+                    <img class="fp-shot" src="assets/projects/el3mmary-hero.webp" alt="El3mmary furniture &mdash; showroom hero" loading="lazy">
+                  </div>
+                  <div class="fp-thumbs">
+                    <img class="fp-thumb active" src="assets/projects/el3mmary-hero.webp" data-full="assets/projects/el3mmary-hero.webp" alt="El3mmary furniture &mdash; showroom hero">
+                    <img class="fp-thumb" src="assets/projects/el3mmary-craft.webp" data-full="assets/projects/el3mmary-craft.webp" alt="El3mmary furniture &mdash; the workshop story">
+                    <img class="fp-thumb" src="assets/projects/el3mmary-collection.webp" data-full="assets/projects/el3mmary-collection.webp" alt="El3mmary furniture &mdash; rooms collection">
+                  </div>
+
+                  <span class="project-badge fp-badge"><i class="fa fa-couch"></i> Full-Stack</span>
+                  <div class="project-header">
+                    <div class="project-header-text">
+                      <h2>El3mmary &mdash; Furniture Showroom</h2>
+                      <h4>Furniture Showroom &bull; Production &amp; Payments Portal &bull; Live Client Project</h4>
+                    </div>
+                  </div>
+
+                  <div class="tech-tags">
+                    <span class="tech-tag">React 19</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Tailwind CSS</span>
+                    <span class="tech-tag">Supabase</span>
+                    <span class="tech-tag">Vite</span>
+                  </div>
+
+                  <ul class="project-desc">
+                    <li>Arabic showroom site for a furniture workshop &mdash; RTL editorial layout and custom typography &mdash; plus a staff and customer portal behind a login.</li>
+                    <li>The portal follows each order through clients, room visits, contracts, production stages and payments on Supabase, with role-based dashboards, PDF and Excel exports and a WhatsApp notification gateway.</li>
+                  </ul>
+
+                  <div class="project-links">
+                    <a href="https://el3mmary-furniture.vercel.app/alammary-furniture.html" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                      <i class="fa fa-arrow-up-right-from-square"></i> Live Site
+                    </a>
+                    <a href="https://github.com/Seif-83/El3mmary-furniture" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
+                      <i class="fab fa-github"></i> Source Code
+                    </a>
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="fp-card padd-15" data-category="web">
+                <div class="project-card">
+
+                  <div class="fp-shot-wrap">
+                    <div class="mockup-bar">
+                      <span class="mockup-dot red"></span><span class="mockup-dot yellow"></span><span class="mockup-dot green"></span>
+                      <span class="mockup-url">seif-83.github.io/Zad_El_5er</span>
+                    </div>
+                    <img class="fp-shot" src="assets/projects/zad-hero.webp" alt="Zad El 5er grocery store &mdash; hero" loading="lazy">
+                  </div>
+                  <div class="fp-thumbs">
+                    <img class="fp-thumb active" src="assets/projects/zad-hero.webp" data-full="assets/projects/zad-hero.webp" alt="Zad El 5er grocery store &mdash; hero">
+                    <img class="fp-thumb" src="assets/projects/zad-catalog.webp" data-full="assets/projects/zad-catalog.webp" alt="Zad El 5er grocery store &mdash; offers and catalogue">
+                    <img class="fp-thumb" src="assets/projects/zad-products.webp" data-full="assets/projects/zad-products.webp" alt="Zad El 5er grocery store &mdash; product grid">
+                  </div>
+
+                  <span class="project-badge fp-badge"><i class="fa fa-cart-shopping"></i> Web</span>
+                  <div class="project-header">
+                    <div class="project-header-text">
+                      <h2>Zad El 5er &mdash; Grocery Store</h2>
+                      <h4>Online Grocery Catalogue &bull; Cart &amp; WhatsApp Orders &bull; Live Client Project</h4>
+                    </div>
+                  </div>
+
+                  <div class="tech-tags">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Vite</span>
+                    <span class="tech-tag">RTL</span>
+                    <span class="tech-tag">GitHub Pages</span>
+                  </div>
+
+                  <ul class="project-desc">
+                    <li>Arabic RTL grocery catalogue for a local supermarket: category filters, live search, offer banners and a product grid of everyday goods.</li>
+                    <li>Cart with quantities and totals, then a one-tap WhatsApp order with the whole basket prefilled; static build deployed on GitHub Pages.</li>
+                  </ul>
+
+                  <div class="project-links">
+                    <a href="https://seif-83.github.io/Zad_El_5er/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                      <i class="fa fa-arrow-up-right-from-square"></i> Live Site
+                    </a>
+                    <a href="https://github.com/Seif-83/Zad_El_5er" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
+                      <i class="fab fa-github"></i> Source Code
+                    </a>
+                  </div>
+
+                </div>
+              </div>
+
             </div>
           </div>
         </div>
