@@ -1263,6 +1263,12 @@
       font-family: monospace;
       color: var(--text-black-700);
     }
+    .mockup-url.blurred {
+      filter: blur(4px);
+      -webkit-user-select: none;
+      user-select: none;
+      pointer-events: none;
+    }
     .mockup-canvas {
       padding: 24px;
       background: linear-gradient(135deg, rgba(236, 24, 57, 0.04), rgba(0,0,0,0.1));
@@ -1308,6 +1314,17 @@
       border-color: var(--skin-color);
       background: transparent;
       color: var(--skin-color);
+    }
+    .project-link-btn.locked {
+      opacity: 0.6;
+      cursor: not-allowed;
+      border-style: dashed;
+    }
+    .project-link-btn.locked:hover {
+      background: transparent;
+      color: var(--skin-color);
+      transform: none;
+      box-shadow: none;
     }
 
 
@@ -2494,7 +2511,7 @@
                   <div class="fp-shot-wrap">
                     <div class="mockup-bar">
                       <span class="mockup-dot red"></span><span class="mockup-dot yellow"></span><span class="mockup-dot green"></span>
-                      <span class="mockup-url">mr-amr-chatbot-1.vercel.app</span>
+                      <span class="mockup-url blurred">••••••••••••••••.vercel.app</span>
                     </div>
                     <img class="fp-shot" src="assets/projects/mr-amr-chatbot-hero.webp" alt="Mr. Amr Mohsen AI math assistant &mdash; landing page" loading="lazy">
                   </div>
@@ -2526,9 +2543,9 @@
                   </ul>
 
                   <div class="project-links">
-                    <a href="https://mr-amr-chatbot-1.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                      <i class="fa fa-arrow-up-right-from-square"></i> Live Site
-                    </a>
+                    <button type="button" class="project-link-btn locked" disabled title="Private Client Site">
+                      <i class="fa fa-lock"></i> Live Site
+                    </button>
                     <a href="https://github.com/Seif-83/Baba-Chatbot" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
                       <i class="fab fa-github"></i> Source Code
                     </a>
@@ -2543,7 +2560,7 @@
                   <div class="fp-shot-wrap">
                     <div class="mockup-bar">
                       <span class="mockup-dot red"></span><span class="mockup-dot yellow"></span><span class="mockup-dot green"></span>
-                      <span class="mockup-url">ahmed-ref3t-platform.vercel.app</span>
+                      <span class="mockup-url blurred">••••••••••••••••.vercel.app</span>
                     </div>
                     <img class="fp-shot" src="assets/projects/ahmed-ref3t-hero.webp" alt="Ahmed Refaat Arabic language platform &mdash; landing page" loading="lazy">
                   </div>
@@ -2576,9 +2593,9 @@
                   </ul>
 
                   <div class="project-links">
-                    <a href="https://ahmed-ref3t-platform.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                      <i class="fa fa-arrow-up-right-from-square"></i> Live Site
-                    </a>
+                    <button type="button" class="project-link-btn locked" disabled title="Private Client Site">
+                      <i class="fa fa-lock"></i> Live Site
+                    </button>
                     <a href="https://github.com/Seif-83/ahmed-ref3t-platform" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
                       <i class="fab fa-github"></i> Source Code
                     </a>
@@ -2641,7 +2658,7 @@
                   <div class="fp-shot-wrap">
                     <div class="mockup-bar">
                       <span class="mockup-dot red"></span><span class="mockup-dot yellow"></span><span class="mockup-dot green"></span>
-                      <span class="mockup-url">el3mmary-furniture.vercel.app</span>
+                      <span class="mockup-url blurred">••••••••••••••••.vercel.app</span>
                     </div>
                     <img class="fp-shot" src="assets/projects/el3mmary-hero.webp" alt="El3mmary furniture &mdash; showroom hero" loading="lazy">
                   </div>
@@ -2673,9 +2690,9 @@
                   </ul>
 
                   <div class="project-links">
-                    <a href="https://el3mmary-furniture.vercel.app/alammary-furniture.html" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                      <i class="fa fa-arrow-up-right-from-square"></i> Live Site
-                    </a>
+                    <button type="button" class="project-link-btn locked" disabled title="Private Client Site">
+                      <i class="fa fa-lock"></i> Live Site
+                    </button>
                     <a href="https://github.com/Seif-83/El3mmary-furniture" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
                       <i class="fab fa-github"></i> Source Code
                     </a>
